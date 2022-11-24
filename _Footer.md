@@ -1,1 +1,1 @@
-Direitos reservador a MOTOMAMI Company
+Direitos reservados a MOTOMAMI Company
