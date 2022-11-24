@@ -11,4 +11,4 @@ Nossa entidade principal será artista, e a ela teremos 6 domínios relacionados
 5. Eventos
 6. Instrumentos
 
-[MOTOMAMI](https://youtu.be/OqoNLbQkX04)
+[ESCUTE MOTOMAMI](https://youtu.be/OqoNLbQkX04)
